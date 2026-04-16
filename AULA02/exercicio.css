@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+
+body{
+    background-color: #000000;
+    color: rgb(135, 192, 241);
+    font-family: monospace;
+}
+
+h1{
+    font-family: "Bungee", sans-serif;
+    text-shadow: -5px 5px 5px rgb(11, 39, 99);
+}
+
+p{
+    font-size: 20px;
+    text-shadow: -5px 5px 5px rgb(11, 39, 99);
+    text-align: left;
+    font-style: italic;
+    line-height: 100%;
+}

@@ -1,0 +1,21 @@
+body{
+    background-color: black;
+    color: rgb(15, 15, 107);
+}
+
+p{
+    font-weight: 900;
+    line-height: 100%;
+    text-shadow: -5px 5px 5px rgb(0, 0, 78);
+}
+
+span{
+    display: flex;
+    font-style: italic;
+    text-align: right;
+}
+
+h1{
+    text-align: center;
+    text-shadow: -5px 5px 5px rgb(0, 0, 78);
+}

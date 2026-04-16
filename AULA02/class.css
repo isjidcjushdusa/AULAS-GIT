@@ -1,0 +1,30 @@
+body{
+    background-color: #690b0b;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    font-family: monospace;
+    font-size: 30px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+/* p{ 
+    text-align: center;
+}
+*/
+.isa{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.ex{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.sla{
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+}
